@@ -1,22 +1,22 @@
 {
   "repo": "beruangs/ndamelequipment-imagehost",
   "branch": "master",
-  "generatedAt": "2026-11-28T18:15:46.982Z",
+  "generatedAt": "2026-11-28T18:52:18.229Z",
   "totalAlbums": 1,
-  "totalImages": 7,
+  "totalImages": 8,
   "sections": [
     {
       "name": "gallery-bts",
       "path": "media/gallery-bts",
       "albumCount": 1,
-      "imageCount": 7,
+      "imageCount": 8,
       "albums": [
         {
           "id": "media/gallery-bts/ndamelproduction_sanubari",
           "name": "ndamelproduction_sanubari",
           "path": "media/gallery-bts/ndamelproduction_sanubari",
           "cover": "media/gallery-bts/ndamelproduction_sanubari/1.webp",
-          "count": 7,
+          "count": 8,
           "images": [
             {
               "name": "1.webp",
@@ -52,6 +52,11 @@
               "name": "7.webp",
               "path": "media/gallery-bts/ndamelproduction_sanubari/7.webp",
               "size": 2107888
+            },
+            {
+              "name": "cover.webp",
+              "path": "media/gallery-bts/ndamelproduction_sanubari/cover.webp",
+              "size": 954266
             }
           ]
         }
