@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ndamelequipment — Media Host</title>
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container header-inner">
+      <div class="brand-group">
+        <a href="#" class="brand" id="homeLink">ndamelequipment</a>
+        <span class="badge" id="statsBadge">Loading...</span>
+      </div>
+      <div class="search-wrap">
+        <input
+          type="search"
+          id="searchInput"
+          class="search-input"
+          placeholder="Cari folder atau nama file..."
+          autocomplete="off"
+          aria-label="Cari folder atau nama file"
+        />
+      </div>
+    </div>
+  </header>
+
+  <main class="container main">
+    <nav class="toolbar" id="toolbar" hidden>
+      <div class="breadcrumb" id="breadcrumb"></div>
+      <div class="toolbar-actions">
+        <button type="button" class="btn btn-outline" id="backBtn">← Kembali</button>
+        <button type="button" class="btn btn-primary" id="copyAllBtn">Copy All Links</button>
+      </div>
+    </nav>
+
+    <div id="app" class="content">
+      <div class="state-box">Memuat daftar media...</div>
+    </div>
+  </main>
+
+  <div class="lightbox" id="lightbox" hidden role="dialog" aria-modal="true" aria-label="Preview gambar">
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-dialog">
+      <div class="lightbox-header">
+        <span class="lightbox-title" id="lightboxTitle"></span>
+        <div class="lightbox-actions">
+          <button type="button" class="btn btn-primary btn-sm" id="lightboxCopyBtn">Copy Raw Link</button>
+          <a href="#" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm" id="lightboxOpenBtn">Buka Raw</a>
+          <button type="button" class="btn btn-outline btn-sm" id="lightboxCloseBtn" aria-label="Tutup">✕</button>
+        </div>
+      </div>
+      <div class="lightbox-body">
+        <button type="button" class="lightbox-nav prev" id="lightboxPrev" aria-label="Sebelumnya">‹</button>
+        <img id="lightboxImg" src="" alt="" />
+        <button type="button" class="lightbox-nav next" id="lightboxNext" aria-label="Berikutnya">›</button>
+      </div>
+      <div class="lightbox-footer">
+        <code class="lightbox-url" id="lightboxUrl"></code>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="./app.js" defer></script>
+</body>
+</html>
+
