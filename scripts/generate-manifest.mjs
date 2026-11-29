@@ -88,11 +88,13 @@ function buildManifest() {
       if (child.isDirectory()) {
         const images = collectImagesRecursive(childFull, childRel);
         if (images.length > 0) {
+          const coverImg =
+            images.find((img) => /^cover\./i.test(img.name)) || images[0];
           albums.push({
             id: childRel,
             name: child.name,
             path: childRel,
-            cover: images[0].path,
+            cover: coverImg.path,
             count: images.length,
             images,
           });

@@ -1,21 +1,149 @@
 {
   "repo": "beruangs/ndamelequipment-imagehost",
   "branch": "master",
-  "generatedAt": "2026-11-28T18:52:18.229Z",
-  "totalAlbums": 1,
-  "totalImages": 8,
+  "generatedAt": "2026-11-29T05:52:14.195Z",
+  "totalAlbums": 3,
+  "totalImages": 30,
   "sections": [
     {
       "name": "gallery-bts",
       "path": "media/gallery-bts",
-      "albumCount": 1,
-      "imageCount": 8,
+      "albumCount": 3,
+      "imageCount": 30,
       "albums": [
+        {
+          "id": "media/gallery-bts/lakonamapictures_nilaimila",
+          "name": "lakonamapictures_nilaimila",
+          "path": "media/gallery-bts/lakonamapictures_nilaimila",
+          "cover": "media/gallery-bts/lakonamapictures_nilaimila/cover.webp",
+          "count": 13,
+          "images": [
+            {
+              "name": "1.webp",
+              "path": "media/gallery-bts/lakonamapictures_nilaimila/1.webp",
+              "size": 2280864
+            },
+            {
+              "name": "2.webp",
+              "path": "media/gallery-bts/lakonamapictures_nilaimila/2.webp",
+              "size": 1459950
+            },
+            {
+              "name": "3.webp",
+              "path": "media/gallery-bts/lakonamapictures_nilaimila/3.webp",
+              "size": 1882386
+            },
+            {
+              "name": "4.webp",
+              "path": "media/gallery-bts/lakonamapictures_nilaimila/4.webp",
+              "size": 2061102
+            },
+            {
+              "name": "5.webp",
+              "path": "media/gallery-bts/lakonamapictures_nilaimila/5.webp",
+              "size": 1987872
+            },
+            {
+              "name": "6.webp",
+              "path": "media/gallery-bts/lakonamapictures_nilaimila/6.webp",
+              "size": 1751626
+            },
+            {
+              "name": "7.webp",
+              "path": "media/gallery-bts/lakonamapictures_nilaimila/7.webp",
+              "size": 2041748
+            },
+            {
+              "name": "8.webp",
+              "path": "media/gallery-bts/lakonamapictures_nilaimila/8.webp",
+              "size": 2311882
+            },
+            {
+              "name": "9.webp",
+              "path": "media/gallery-bts/lakonamapictures_nilaimila/9.webp",
+              "size": 2432670
+            },
+            {
+              "name": "10.webp",
+              "path": "media/gallery-bts/lakonamapictures_nilaimila/10.webp",
+              "size": 2399804
+            },
+            {
+              "name": "11.webp",
+              "path": "media/gallery-bts/lakonamapictures_nilaimila/11.webp",
+              "size": 2111686
+            },
+            {
+              "name": "12.webp",
+              "path": "media/gallery-bts/lakonamapictures_nilaimila/12.webp",
+              "size": 2272776
+            },
+            {
+              "name": "cover.webp",
+              "path": "media/gallery-bts/lakonamapictures_nilaimila/cover.webp",
+              "size": 719070
+            }
+          ]
+        },
+        {
+          "id": "media/gallery-bts/logline_mendarah",
+          "name": "logline_mendarah",
+          "path": "media/gallery-bts/logline_mendarah",
+          "cover": "media/gallery-bts/logline_mendarah/cover.webp",
+          "count": 9,
+          "images": [
+            {
+              "name": "1.webp",
+              "path": "media/gallery-bts/logline_mendarah/1.webp",
+              "size": 1927466
+            },
+            {
+              "name": "2.webp",
+              "path": "media/gallery-bts/logline_mendarah/2.webp",
+              "size": 1438060
+            },
+            {
+              "name": "3.webp",
+              "path": "media/gallery-bts/logline_mendarah/3.webp",
+              "size": 1429312
+            },
+            {
+              "name": "4.webp",
+              "path": "media/gallery-bts/logline_mendarah/4.webp",
+              "size": 1511160
+            },
+            {
+              "name": "5.webp",
+              "path": "media/gallery-bts/logline_mendarah/5.webp",
+              "size": 1430924
+            },
+            {
+              "name": "6.webp",
+              "path": "media/gallery-bts/logline_mendarah/6.webp",
+              "size": 1461614
+            },
+            {
+              "name": "7.webp",
+              "path": "media/gallery-bts/logline_mendarah/7.webp",
+              "size": 1584914
+            },
+            {
+              "name": "8.webp",
+              "path": "media/gallery-bts/logline_mendarah/8.webp",
+              "size": 1723128
+            },
+            {
+              "name": "cover.webp",
+              "path": "media/gallery-bts/logline_mendarah/cover.webp",
+              "size": 732364
+            }
+          ]
+        },
         {
           "id": "media/gallery-bts/ndamelproduction_sanubari",
           "name": "ndamelproduction_sanubari",
           "path": "media/gallery-bts/ndamelproduction_sanubari",
-          "cover": "media/gallery-bts/ndamelproduction_sanubari/1.webp",
+          "cover": "media/gallery-bts/ndamelproduction_sanubari/cover.webp",
           "count": 8,
           "images": [
             {

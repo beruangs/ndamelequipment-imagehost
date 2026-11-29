@@ -77,9 +77,16 @@
     if (!images || images.length === 0) {
       return { isSequential: false, label: "kosong" };
     }
-    const isSequential = images.every((img, idx) => img.name === `${idx + 1}.webp`);
+    const numbered = images.filter((img) => !/^cover\./i.test(img.name));
+    const hasCover = numbered.length !== images.length;
+    const isSequential =
+      numbered.length > 0 &&
+      numbered.every((img, idx) => img.name === `${idx + 1}.webp`);
     if (isSequential) {
-      return { isSequential: true, label: `1–${images.length}.webp` };
+      return {
+        isSequential: true,
+        label: hasCover ? `1–${numbered.length}.webp + cover` : `1–${numbered.length}.webp`,
+      };
     }
     return { isSequential: false, label: "non-sequential" };
   }

@@ -132,6 +132,10 @@ button {
   border-bottom: 1px solid var(--border);
 }
 
+.toolbar[hidden] {
+  display: none;
+}
+
 .breadcrumb {
   display: flex;
   align-items: center;
