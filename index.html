@@ -28,9 +28,13 @@
 
   <main class="container main">
     <nav class="toolbar" id="toolbar" hidden>
-      <div class="breadcrumb" id="breadcrumb"></div>
+      <div class="toolbar-left">
+        <div class="breadcrumb" id="breadcrumb"></div>
+        <span class="badge" id="albumMetaBadge"></span>
+      </div>
       <div class="toolbar-actions">
         <button type="button" class="btn btn-outline" id="backBtn">← Kembali</button>
+        <button type="button" class="btn btn-outline" id="copyFolderBtn">Copy Folder</button>
         <button type="button" class="btn btn-primary" id="copyAllBtn">Copy All Links</button>
       </div>
     </nav>

@@ -4,7 +4,9 @@
   const searchInput = document.getElementById("searchInput");
   const toolbarEl = document.getElementById("toolbar");
   const breadcrumbEl = document.getElementById("breadcrumb");
+  const albumMetaBadge = document.getElementById("albumMetaBadge");
   const backBtn = document.getElementById("backBtn");
+  const copyFolderBtn = document.getElementById("copyFolderBtn");
   const copyAllBtn = document.getElementById("copyAllBtn");
   const homeLink = document.getElementById("homeLink");
   const toastEl = document.getElementById("toast");
@@ -71,6 +73,17 @@
     }
   }
 
+  function getRangeInfo(images) {
+    if (!images || images.length === 0) {
+      return { isSequential: false, label: "kosong" };
+    }
+    const isSequential = images.every((img, idx) => img.name === `${idx + 1}.webp`);
+    if (isSequential) {
+      return { isSequential: true, label: `1–${images.length}.webp` };
+    }
+    return { isSequential: false, label: "non-sequential" };
+  }
+
   function findAlbumById(albumId) {
     for (const section of manifest.sections) {
       for (const album of section.albums) {
@@ -116,21 +129,53 @@
       gridEl.className = "album-grid";
 
       for (const album of matchedAlbums) {
-        const card = document.createElement("button");
-        card.type = "button";
+        const range = getRangeInfo(album.images);
+        const card = document.createElement("article");
         card.className = "album-card";
-        card.innerHTML = `
+
+        const openBtn = document.createElement("button");
+        openBtn.type = "button";
+        openBtn.className = "album-open-btn";
+        openBtn.innerHTML = `
           <div class="album-thumb">
             <img src="${getPreviewUrl(album.cover)}" alt="${escapeHtml(album.name)}" loading="lazy" decoding="async" />
           </div>
           <div class="album-info">
-            <span class="album-name">${escapeHtml(album.name)}</span>
-            <span class="album-count">${album.count} foto</span>
+            <span class="album-name" title="${escapeHtml(album.name)}">${escapeHtml(album.name)}</span>
+            <div class="album-meta-row">
+              <span class="album-count">${album.count} foto</span>
+              <span class="range-badge ${range.isSequential ? "" : "warn"}">${escapeHtml(range.label)}</span>
+            </div>
           </div>
         `;
-        card.addEventListener("click", () => {
+        openBtn.addEventListener("click", () => {
           window.location.hash = `album/${encodeURIComponent(album.id)}`;
         });
+
+        const actions = document.createElement("div");
+        actions.className = "album-actions";
+
+        const copyNameBtn = document.createElement("button");
+        copyNameBtn.type = "button";
+        copyNameBtn.className = "btn btn-outline btn-sm";
+        copyNameBtn.textContent = "Copy Folder";
+        copyNameBtn.addEventListener("click", () => {
+          copyText(album.name, `Folder disalin: ${album.name}`);
+        });
+
+        const copyLinksBtn = document.createElement("button");
+        copyLinksBtn.type = "button";
+        copyLinksBtn.className = "btn btn-primary btn-sm";
+        copyLinksBtn.textContent = "Copy Links";
+        copyLinksBtn.addEventListener("click", () => {
+          const urls = album.images.map((img) => getRawUrl(img.path)).join("\n");
+          copyText(urls, `${album.images.length} raw links disalin!`);
+        });
+
+        actions.appendChild(copyNameBtn);
+        actions.appendChild(copyLinksBtn);
+        card.appendChild(openBtn);
+        card.appendChild(actions);
         gridEl.appendChild(card);
       }
 
@@ -149,6 +194,9 @@
   function renderAlbum(section, album, query = "") {
     currentAlbum = { section, album };
     toolbarEl.hidden = false;
+
+    const range = getRangeInfo(album.images);
+    albumMetaBadge.textContent = `${album.count} foto · ${range.label}`;
 
     breadcrumbEl.innerHTML = "";
     const homeBtn = document.createElement("button");
@@ -294,6 +342,11 @@
 
   backBtn.addEventListener("click", () => {
     window.location.hash = "";
+  });
+
+  copyFolderBtn.addEventListener("click", () => {
+    if (!currentAlbum) return;
+    copyText(currentAlbum.album.name, `Folder disalin: ${currentAlbum.album.name}`);
   });
 
   copyAllBtn.addEventListener("click", () => {
