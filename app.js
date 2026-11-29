@@ -36,6 +36,10 @@
     return `https://raw.githubusercontent.com/${manifest.repo}/${manifest.branch}/${encodePath(relPath)}`;
   }
 
+  function getFolderRawUrl(relPath) {
+    return `${getRawUrl(relPath)}/`;
+  }
+
   function getPreviewUrl(relPath) {
     return `./${encodePath(relPath)}`;
   }
@@ -167,7 +171,7 @@
         copyNameBtn.className = "btn btn-outline btn-sm";
         copyNameBtn.textContent = "Copy Folder";
         copyNameBtn.addEventListener("click", () => {
-          copyText(album.name, `Folder disalin: ${album.name}`);
+          copyText(getFolderRawUrl(album.path), `Folder URL disalin: ${album.name}`);
         });
 
         const copyLinksBtn = document.createElement("button");
@@ -353,7 +357,10 @@
 
   copyFolderBtn.addEventListener("click", () => {
     if (!currentAlbum) return;
-    copyText(currentAlbum.album.name, `Folder disalin: ${currentAlbum.album.name}`);
+    copyText(
+      getFolderRawUrl(currentAlbum.album.path),
+      `Folder URL disalin: ${currentAlbum.album.name}`
+    );
   });
 
   copyAllBtn.addEventListener("click", () => {
