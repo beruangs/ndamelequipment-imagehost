@@ -1,15 +1,15 @@
 {
   "repo": "beruangs/ndamelequipment-imagehost",
   "branch": "master",
-  "generatedAt": "2026-11-29T05:54:02.767Z",
-  "totalAlbums": 3,
-  "totalImages": 30,
+  "generatedAt": "2026-12-25T19:41:29.405Z",
+  "totalAlbums": 5,
+  "totalImages": 81,
   "sections": [
     {
       "name": "gallery-bts",
       "path": "media/gallery-bts",
-      "albumCount": 3,
-      "imageCount": 30,
+      "albumCount": 5,
+      "imageCount": 81,
       "albums": [
         {
           "id": "media/gallery-bts/lakonamapictures_nilaimila",
@@ -185,6 +185,279 @@
               "name": "cover.webp",
               "path": "media/gallery-bts/ndamelproduction_sanubari/cover.webp",
               "size": 954266
+            }
+          ]
+        },
+        {
+          "id": "media/gallery-bts/ndamelproduction_satuyangtersisa",
+          "name": "ndamelproduction_satuyangtersisa",
+          "path": "media/gallery-bts/ndamelproduction_satuyangtersisa",
+          "cover": "media/gallery-bts/ndamelproduction_satuyangtersisa/cover.webp",
+          "count": 35,
+          "images": [
+            {
+              "name": "1.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/1.webp",
+              "size": 1772670
+            },
+            {
+              "name": "2.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/2.webp",
+              "size": 1735780
+            },
+            {
+              "name": "3.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/3.webp",
+              "size": 1629644
+            },
+            {
+              "name": "4.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/4.webp",
+              "size": 1605016
+            },
+            {
+              "name": "5.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/5.webp",
+              "size": 2191144
+            },
+            {
+              "name": "6.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/6.webp",
+              "size": 1891618
+            },
+            {
+              "name": "7.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/7.webp",
+              "size": 1944636
+            },
+            {
+              "name": "8.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/8.webp",
+              "size": 1893788
+            },
+            {
+              "name": "9.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/9.webp",
+              "size": 1765042
+            },
+            {
+              "name": "10.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/10.webp",
+              "size": 1464648
+            },
+            {
+              "name": "11.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/11.webp",
+              "size": 1808902
+            },
+            {
+              "name": "12.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/12.webp",
+              "size": 2086206
+            },
+            {
+              "name": "13.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/13.webp",
+              "size": 1716052
+            },
+            {
+              "name": "14.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/14.webp",
+              "size": 2053760
+            },
+            {
+              "name": "15.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/15.webp",
+              "size": 2491868
+            },
+            {
+              "name": "16.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/16.webp",
+              "size": 1878366
+            },
+            {
+              "name": "17.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/17.webp",
+              "size": 1759810
+            },
+            {
+              "name": "18.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/18.webp",
+              "size": 1780654
+            },
+            {
+              "name": "19.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/19.webp",
+              "size": 1791236
+            },
+            {
+              "name": "20.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/20.webp",
+              "size": 2149450
+            },
+            {
+              "name": "21.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/21.webp",
+              "size": 2363148
+            },
+            {
+              "name": "22.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/22.webp",
+              "size": 2367828
+            },
+            {
+              "name": "23.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/23.webp",
+              "size": 2234426
+            },
+            {
+              "name": "24.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/24.webp",
+              "size": 1768276
+            },
+            {
+              "name": "25.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/25.webp",
+              "size": 2358986
+            },
+            {
+              "name": "26.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/26.webp",
+              "size": 2022064
+            },
+            {
+              "name": "27.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/27.webp",
+              "size": 2047734
+            },
+            {
+              "name": "28.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/28.webp",
+              "size": 2197356
+            },
+            {
+              "name": "29.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/29.webp",
+              "size": 1469676
+            },
+            {
+              "name": "30.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/30.webp",
+              "size": 2093820
+            },
+            {
+              "name": "31.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/31.webp",
+              "size": 1936388
+            },
+            {
+              "name": "32.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/32.webp",
+              "size": 1525728
+            },
+            {
+              "name": "33.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/33.webp",
+              "size": 2017430
+            },
+            {
+              "name": "34.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/34.webp",
+              "size": 2067430
+            },
+            {
+              "name": "cover.webp",
+              "path": "media/gallery-bts/ndamelproduction_satuyangtersisa/cover.webp",
+              "size": 646502
+            }
+          ]
+        },
+        {
+          "id": "media/gallery-bts/thewearablecritique",
+          "name": "thewearablecritique",
+          "path": "media/gallery-bts/thewearablecritique",
+          "cover": "media/gallery-bts/thewearablecritique/cover.webp",
+          "count": 16,
+          "images": [
+            {
+              "name": "1.webp",
+              "path": "media/gallery-bts/thewearablecritique/1.webp",
+              "size": 2877748
+            },
+            {
+              "name": "2.webp",
+              "path": "media/gallery-bts/thewearablecritique/2.webp",
+              "size": 2379614
+            },
+            {
+              "name": "3.webp",
+              "path": "media/gallery-bts/thewearablecritique/3.webp",
+              "size": 2373640
+            },
+            {
+              "name": "4.webp",
+              "path": "media/gallery-bts/thewearablecritique/4.webp",
+              "size": 2933828
+            },
+            {
+              "name": "5.webp",
+              "path": "media/gallery-bts/thewearablecritique/5.webp",
+              "size": 2540300
+            },
+            {
+              "name": "6.webp",
+              "path": "media/gallery-bts/thewearablecritique/6.webp",
+              "size": 2738640
+            },
+            {
+              "name": "7.webp",
+              "path": "media/gallery-bts/thewearablecritique/7.webp",
+              "size": 1381474
+            },
+            {
+              "name": "8.webp",
+              "path": "media/gallery-bts/thewearablecritique/8.webp",
+              "size": 2020274
+            },
+            {
+              "name": "9.webp",
+              "path": "media/gallery-bts/thewearablecritique/9.webp",
+              "size": 2148416
+            },
+            {
+              "name": "10.webp",
+              "path": "media/gallery-bts/thewearablecritique/10.webp",
+              "size": 1261630
+            },
+            {
+              "name": "11.webp",
+              "path": "media/gallery-bts/thewearablecritique/11.webp",
+              "size": 1325202
+            },
+            {
+              "name": "12.webp",
+              "path": "media/gallery-bts/thewearablecritique/12.webp",
+              "size": 1417904
+            },
+            {
+              "name": "13.webp",
+              "path": "media/gallery-bts/thewearablecritique/13.webp",
+              "size": 1351998
+            },
+            {
+              "name": "14.webp",
+              "path": "media/gallery-bts/thewearablecritique/14.webp",
+              "size": 1469824
+            },
+            {
+              "name": "15.webp",
+              "path": "media/gallery-bts/thewearablecritique/15.webp",
+              "size": 1963630
+            },
+            {
+              "name": "cover.webp",
+              "path": "media/gallery-bts/thewearablecritique/cover.webp",
+              "size": 382252
             }
           ]
         }
